@@ -423,7 +423,7 @@ ALL.forEach(function (o) {
 });
 
 module.exports = {
-  fetchedAt: '2026-12-08 17:35',
+  fetchedAt: '2026-12-09 17:16',
   sources: 'saibodan.com · OpenRouter · cyber-egg',
   offers: ALL
 };
